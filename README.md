@@ -84,3 +84,7 @@ the real site gets reported.
 ## What to do with a finding
 Report it to the brand's fraud team and to ZICTA, and to the registrar or host shown by a WHOIS
 lookup. Do not enter any details on the site.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
