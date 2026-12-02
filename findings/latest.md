@@ -1,17 +1,12 @@
 # ZM Phish Hunter - latest findings
 
-*Last run: 02 December 2026, 14:21 UTC*
+*Last run: 02 December 2026, 20:03 UTC*
 
 Domains are written with `[.]` so they can't be clicked by accident. A finding is a **lead to check**, not proof of a scam.
 
-## New this run (1)
+## New this run (0)
 
-### zesco[.]info
-- **May imitate:** ZESCO
-- **Score:** 65/100 (medium)
-- **Why:** uses the name "zesco" (ZESCO); cheap ending .info; not a .zm address, unlike the real one
-- **First certificate:** none found / not looked up
-- **Status:** exists in DNS
+Nothing new.
 
 ## Last 50 findings
 
