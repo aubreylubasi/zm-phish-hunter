@@ -304,6 +304,19 @@
   ],
   "score": 55
  },
+ "zesco.info": {
+  "brand": "ZESCO",
+  "domain": "zesco.info",
+  "found": "2026-12-02T14:21:46.387300+00:00",
+  "level": "medium",
+  "online": true,
+  "reasons": [
+   "uses the name \"zesco\" (ZESCO)",
+   "cheap ending .info",
+   "not a .zm address, unlike the real one"
+  ],
+  "score": 65
+ },
  "zesco.net": {
   "brand": "ZESCO",
   "domain": "zesco.net",
