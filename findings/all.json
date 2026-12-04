@@ -132,6 +132,19 @@
   ],
   "score": 55
  },
+ "napsa.shop": {
+  "brand": "NAPSA",
+  "domain": "napsa.shop",
+  "found": "2026-12-04T13:30:27.474874+00:00",
+  "level": "medium",
+  "online": true,
+  "reasons": [
+   "uses the name \"napsa\" (NAPSA)",
+   "cheap ending .shop",
+   "not a .zm address, unlike the real one"
+  ],
+  "score": 65
+ },
  "napsaa.com": {
   "brand": "NAPSA",
   "domain": "napsaa.com",
