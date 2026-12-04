@@ -1,17 +1,12 @@
 # ZM Phish Hunter - latest findings
 
-*Last run: 04 December 2026, 13:30 UTC*
+*Last run: 04 December 2026, 19:18 UTC*
 
 Domains are written with `[.]` so they can't be clicked by accident. A finding is a **lead to check**, not proof of a scam.
 
-## New this run (1)
+## New this run (0)
 
-### napsa[.]shop
-- **May imitate:** NAPSA
-- **Score:** 65/100 (medium)
-- **Why:** uses the name "napsa" (NAPSA); cheap ending .shop; not a .zm address, unlike the real one
-- **First certificate:** none found / not looked up
-- **Status:** exists in DNS
+Nothing new.
 
 ## Last 50 findings
 
