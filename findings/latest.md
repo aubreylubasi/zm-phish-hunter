@@ -1,6 +1,6 @@
 # ZM Phish Hunter - latest findings
 
-*Last run: 28 December 2026, 22:25 UTC*
+*Last run: 29 December 2026, 07:02 UTC*
 
 Domains are written with `[.]` so they can't be clicked by accident. A finding is a **lead to check**, not proof of a scam.
 
